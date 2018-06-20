@@ -27,7 +27,7 @@
 - [交易收款API(rest.payment)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E6%94%B6%E5%8D%95API(rest.payment))
 - [绑卡操作API(rest.bind-card)](https://github.com/xinyongfei/sdk-document/wiki/%E7%BB%91%E5%8D%A1API(rest.bind.card))
 - [贷后数据API(get.consumer.credit)](https://github.com/xinyongfei/sdk-document/wiki/%E8%B4%B7%E5%90%8E%E6%95%B0%E6%8D%AEAPI(get.consumer.credit))
-- [预查询可用优惠券API](https://github.com/xinyongfei/sdk-document/wiki/%E5%8F%AF%E7%94%A8%E4%BC%98%E6%83%A0%E5%88%B8%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
+- [预查询可用优惠券API(get.available.coupons)](https://github.com/xinyongfei/sdk-document/wiki/%E5%8F%AF%E7%94%A8%E4%BC%98%E6%83%A0%E5%88%B8%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
 
 
 
