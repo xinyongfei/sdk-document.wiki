@@ -11,6 +11,7 @@ name|姓名|String|必填|姓名|张三
 mobile|手机号|String|必填|手机号|18521643212
 source_type|端类型|String|必填|端类型|wap
 extra_param|额外参数|String|选填|额外参数|111
+type|类型|String|必填|1锁定额度2解锁额度|1
 ip|用户ip|String|必填|客户端IP|'127.0.0.1'
 
 ### 请求参数示例
@@ -24,7 +25,8 @@ ip|用户ip|String|必填|客户端IP|'127.0.0.1'
 	    "source_type":"wap",
 	    "return_url":"https://url/retrun_url",
 	    "notify_url":"https://url/notify_url",
-	    "extra_param":"111"
+	    "extra_param":"111",
+	    "type":"1"
 	},
 	{
 	    "apply_id":"11111111111",
@@ -34,7 +36,8 @@ ip|用户ip|String|必填|客户端IP|'127.0.0.1'
 	    "source_type":"wap",
 	    "return_url":"https://url/retrun_url",
 	    "notify_url":"https://url/notify_url",
-	    "extra_param":"111"
+	    "extra_param":"111",
+	    "type":"1"
 	}
 ]
 ```
