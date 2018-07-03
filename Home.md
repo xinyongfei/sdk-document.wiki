@@ -28,6 +28,8 @@
 - [绑卡操作API(rest.bind-card)](https://github.com/xinyongfei/sdk-document/wiki/%E7%BB%91%E5%8D%A1API(rest.bind.card))
 - [贷后数据API(get.consumer.credit)](https://github.com/xinyongfei/sdk-document/wiki/%E8%B4%B7%E5%90%8E%E6%95%B0%E6%8D%AEAPI(get.consumer.credit))
 - [预查询可用优惠券API(get.available.coupons)](https://github.com/xinyongfei/sdk-document/wiki/%E5%8F%AF%E7%94%A8%E4%BC%98%E6%83%A0%E5%88%B8%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
+- [批量申请额度(credit.batch apply)](https://github.com/xinyongfei/sdk-document/wiki/%E6%89%B9%E9%87%8F%E7%94%B3%E8%AF%B7%E9%A2%9D%E5%BA%A6(credit.batch-apply).md)
+- [用户锁额API(credit.batch lock)](https://github.com/xinyongfei/sdk-document/wiki/%E7%94%A8%E6%88%B7%E9%94%81%E9%A2%9DAPI(credit.batch-lock))
 
 
 
