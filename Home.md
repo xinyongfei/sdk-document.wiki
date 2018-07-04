@@ -30,6 +30,7 @@
 - [预查询可用优惠券API(get.available.coupons)](https://github.com/xinyongfei/sdk-document/wiki/%E5%8F%AF%E7%94%A8%E4%BC%98%E6%83%A0%E5%88%B8%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
 - [用户锁额API(credit.batch-lock)](https://github.com/xinyongfei/sdk-document/wiki/%E7%94%A8%E6%88%B7%E9%94%81%E9%A2%9DAPI(credit.batch-lock))
 - [批量支付处理接口(rest.batch-pay)](https://github.com/xinyongfei/sdk-document/wiki/%E6%89%B9%E9%87%8F%E6%94%AF%E4%BB%98%E5%A4%84%E7%90%86%E6%8E%A5%E5%8F%A3(rest.batch-pay))
+- [用户解锁API(credit.batch unlock)](https://github.com/xinyongfei/sdk-document/wiki/%E7%94%A8%E6%88%B7%E8%A7%A3%E9%94%81API(credit.batch-unlock))
 
 
 
