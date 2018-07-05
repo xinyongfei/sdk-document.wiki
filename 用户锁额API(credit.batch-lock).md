@@ -51,7 +51,7 @@ quota|额度|int|是||20000
 		},
 		{
 		    "mobile":"手机号",
-		    "status":"SUCCESS"
+		    "status":"SUCCESS",
                     "quota":20000
 		}
     ]
