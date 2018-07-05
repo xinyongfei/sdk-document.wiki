@@ -9,9 +9,7 @@ method: credit.batch.lock<br/>
 ----|----|----|----|----|----
 apply_id|商户申请id|String|必填|本次额度申请的id|10010101
 mobile|手机号|String|必填|手机号|18521643212
-source_type|端类型|String|必填|端类型|wap
 type|类型|String|必填|1锁额2解锁|1
-ip|用户ip|String|必填|客户端IP|'127.0.0.1'
 
 ### 请求参数示例
 ```json
@@ -19,16 +17,12 @@ ip|用户ip|String|必填|客户端IP|'127.0.0.1'
 	{
 	    "apply_id":"11111111111",
 	    "mobile":"18521643212",
-	    "source_type":"wap",
-            "type":"1",
-	    "ip":"58.37.181.131"
+            "type":"1"
 	},
 	{
 	    "apply_id":"11111111111",
 	    "mobile":"18521643212",
-	    "source_type":"wap",
-            "type":"1",
-	    "ip":"58.37.181.131"
+            "type":"1"
 	}
 ]
 ```
@@ -42,6 +36,7 @@ data|数组返回|Array|是||
 如果成功生成交易单则应答里包含下述结果
 mobile|手机号|String|必填|手机号|18521643212
 status|状态|String|是|'SUCCESS':成功，'FAILED':失败，'NONE':未处理|SUCCESS
+quota|额度|int|是||20000
 
 ### 响应成功参数示例
 ```json
@@ -51,11 +46,13 @@ status|状态|String|是|'SUCCESS':成功，'FAILED':失败，'NONE':未处理|S
     "data" : [
 		{
 		    "mobile":"手机号",
-		    "status":"SUCCESS"
+		    "status":"SUCCESS",
+                    "quota":20000
 		},
 		{
 		    "mobile":"手机号",
 		    "status":"SUCCESS"
+                    "quota":20000
 		}
     ]
     
