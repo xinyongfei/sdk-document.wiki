@@ -7,7 +7,6 @@ method: credit.batch.lock<br/>
 ### 请求参数说明
 参数|参数名称|类型|必填|描述|范例
 ----|----|----|----|----|----
-apply_id|申请id|String|必填|本次额度/解锁申请的id（锁额和解锁的申请ID需要一致）|10010101
 mobile|手机号|String|必填|手机号|18521643212
 type|类型|String|必填|1锁额2解锁|1
 
@@ -15,12 +14,10 @@ type|类型|String|必填|1锁额2解锁|1
 ```json
 [
 	{
-	    "apply_id":"1000",
 	    "mobile":"18521643212",
             "type":"1"
 	},
 	{
-	    "apply_id":"1000",
 	    "mobile":"18521643212",
             "type":"1"
 	}
@@ -51,7 +48,7 @@ quota|额度|int|是||20000
 		},
 		{
 		    "mobile":"手机号",
-		    "status":"SUCCESS",
+		    "status":"FAIL",
                     "quota":20000
 		}
     ]
