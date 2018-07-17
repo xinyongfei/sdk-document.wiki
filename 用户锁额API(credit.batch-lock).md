@@ -38,7 +38,7 @@ message|返回结果码对应的字符串解释|String|是|如code参数里的�
 data|数组返回|Array|是||
 如果成功生成交易单则应答里包含下述结果
 mobile|手机号|String|必填|手机号|18521643212
-status|状态|String|是|'SUCCESS':成功，'FAILED':失败，'NONE':未处理|SUCCESS
+status|状态|String|是|'SUCCESS':成功，'FAIL':失败，'LOCKED':已经锁额/解锁过|SUCCESS
 quota|额度|int|是||20000
 
 ### 响应成功参数示例
