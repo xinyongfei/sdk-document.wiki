@@ -17,7 +17,7 @@ ip|类型|String|必填|用户请求的ip|127.0.0.1
 ```json
 {
         "mobile":"13341159999",
-	    "id_card_number":"110510199911221619",
+	"id_card_number":"110510199911221619",
         "bank_number":"bank_number",
         "type":"1",
         "ip":"127.0.0.1"
