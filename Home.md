@@ -31,6 +31,7 @@
 - [用户锁额/解锁API(credit.batch.lock)](https://github.com/xinyongfei/sdk-document/wiki/%E7%94%A8%E6%88%B7%E9%94%81%E9%A2%9DAPI(credit.batch-lock))
 - [批量支付处理接口(rest.batch.pay)](https://github.com/xinyongfei/sdk-document/wiki/%E6%89%B9%E9%87%8F%E6%94%AF%E4%BB%98%E5%A4%84%E7%90%86%E6%8E%A5%E5%8F%A3(rest.batch-pay))
 - [（取消）授权自动扣款(credit.auto)](https://github.com/xinyongfei/sdk-document/wiki/%EF%BC%88%E5%8F%96%E6%B6%88%EF%BC%89%E6%8E%88%E6%9D%83%E8%87%AA%E5%8A%A8%E6%89%A3%E6%AC%BE(credit.auto))
+- [手动还款订单信息同步(credit.order.sync)](https://github.com/xinyongfei/sdk-document/wiki/%E6%89%8B%E5%8A%A8%E8%BF%98%E6%AC%BE%E8%AE%A2%E5%8D%95%E4%BF%A1%E6%81%AF%E5%90%8C%E6%AD%A5(credit.order.sync))
 
 
 其他：
