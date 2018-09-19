@@ -10,13 +10,14 @@ method: credit.auto<br/>
 merchant_userid|商户用户唯一编号|String|必填|商户用户唯一编号|xxxxxx
 mobile|手机号|String|必填|手机号|13341159999
 id_card_number|身份证号|String|必填|身份证号|110510199911221619
-bank_number|银行卡号|String|必填|银行卡号|6226090219298748
+bank_number|绑卡Id|String|必填|绑卡Id|6226090219298748
 type|类型|String|必填|1授权自动还款2取消授权额度|1
 ip|类型|String|必填|用户请求的ip|127.0.0.1
 
 ### 请求参数示例
 ```json
 {
+        "merchant_userid":"123456",
         "mobile":"13341159999",
 	"id_card_number":"110510199911221619",
         "bank_number":"bank_number",
