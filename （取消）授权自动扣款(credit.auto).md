@@ -7,6 +7,7 @@ method: credit.auto<br/>
 ### 请求参数说明
 参数|参数名称|类型|必填|描述|范例
 ----|----|----|----|----|----
+merchant_userid|商户用户唯一编号|String|必填|商户用户唯一编号|xxxxxx
 mobile|手机号|String|必填|手机号|13341159999
 id_card_number|身份证号|String|必填|身份证号|110510199911221619
 bank_number|银行卡号|String|必填|银行卡号|6226090219298748
