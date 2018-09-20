@@ -1,7 +1,7 @@
 <br/>[<<返回文档首页](https://github.com/xinyongfei/sdk-document/wiki/home)<br/>
 
 ### 功能描述
-method: credit.order.compare<br/>
+method: order.compare<br/>
 手动还款订单信息同步
 
 ### 请求参数说明
