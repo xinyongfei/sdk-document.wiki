@@ -7,6 +7,7 @@ method: credit.auto<br/>
 ### 请求参数说明
 参数|参数名称|类型|必填|描述|范例
 ----|----|----|----|----|----
+pay_merchant_no|易宝商户号|String|必填|易宝商户号|xxxxxx
 merchant_userid|商户用户唯一编号|String|必填|商户用户唯一编号|xxxxxx
 mobile|手机号|String|必填|手机号|13341159999
 id_card_number|身份证号|String|必填|身份证号|110510199911221619
@@ -17,7 +18,8 @@ ip|类型|String|必填|用户请求的ip|127.0.0.1
 ### 请求参数示例
 ```json
 {
-        "merchant_userid":"123456",
+        "pay_merchant_no":"1234567899999999999",
+        "merchant_userid":"1234569999999999999",
         "mobile":"13341159999",
 	"id_card_number":"110510199911221619",
         "bank_number":"bank_number",
