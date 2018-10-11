@@ -35,6 +35,8 @@ extra_param |额外参数 |String |否 |若使用该字段，则用户传非空�
 tourists |出行人列表(只传大人信息) |Array <Tourist> |是 |出行人列表，根据出行人数填写，Tourist定义详见下方。 |[{"name":"刘少帅","name_spelling":"liushaoshuai","id_card_number":"610481199207013453","mobile":"18629488128","email":"lesvere@live.com"}]
 loan_user|主贷款人|String|是|主贷款人，有可能与出行人相同，也有可能不同。|{"name":"刘少帅","name_spelling":"liushaoshuai","id_card_number":"610481199207013453","mobile":"18629488128","email":"lesvere@live.com"}
 ip|用户ip|String|必填|客户端IP|'127.0.0.1'
+flight_space_level|舱位等级|String|选填|舱位等级|A>B>C>D>E ，共5个等级
+tickets_source|出票方|String|选填|出票方|‘**航空公司’
 
 ### 响应参数说明
 
