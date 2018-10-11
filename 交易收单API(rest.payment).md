@@ -27,7 +27,7 @@ message|消息|String|接口返回消息
 trade_number|交易号|String|首付游交易号
 trade_status|交易状态|Strint|交易状 (CANCELED,PAY_REJECTED,PAY_SUCCESS,LOAN_FAILED,LOAN_SUCCESS,PAY_FAILED,WAIT_PAY)
 merchant_order_id|商户订单id|String|商户订单号
-order_number|订单金额|String|订单金额
+order_number|订单号|String|交易成功订单号
 total_fee|总服务费|String|订单总服务费
 discount_amount|订单优惠金额|String|订单各种优惠券、活动之后所减金额
 
