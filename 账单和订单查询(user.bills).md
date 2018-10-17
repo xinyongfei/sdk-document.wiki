@@ -29,7 +29,7 @@ billsList|账单| array | 当前订单下的所有账单，数组 | []
 []payment_deadline | 应还款日期 | string | | 2018-10-19
 []paid_time | 还款日期 | string | | 2018-10-17
 []payment_type | 还款方式 | string | | 白条
-[]amount | 应还款金额 | string | | 18 （元）
-[]overdue_fee | 逾期罚金 | string | | 18 （元）
-[]should_pay_amount | 应该还款 | string | | 18 （元）
+[]amount | 应还款金额 | string | | 18 （分）
+[]overdue_fee | 逾期罚金 | string | | 18 （分）
+[]should_pay_amount | 应该还款 | string | | 18 （分）
 []pay_status | 还款状态 | string | paid 已还 unpaid 未还 |
