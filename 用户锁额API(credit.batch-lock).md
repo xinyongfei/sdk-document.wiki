@@ -1,6 +1,6 @@
 <br/>[<<返回文档首页](https://github.com/xinyongfei/sdk-document/wiki/home)<br/>
 
-### 功能描述
+### 功能描述（部分商户需要）
 method: credit.batch.lock<br/>
 商户请求信用飞批量锁定/解锁用户的额度
 
