@@ -38,6 +38,7 @@
 - [订单费率查询接口（trade.rate）](https://github.com/xinyongfei/sdk-document/wiki/%E8%AE%A2%E5%8D%95%E9%87%91%E9%A2%9D%E6%9F%A5%E5%88%86%E6%9C%9F(trade.rate))
 - [用户额度状态查询(user.apply.search)](https://github.com/xinyongfei/sdk-document/wiki/%E7%94%A8%E6%88%B7%E9%A2%9D%E5%BA%A6%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)
 - [用户关闭和开通白条(apply.close)](https://github.com/xinyongfei/sdk-document/wiki/%E5%95%86%E6%88%B7%E8%AF%B7%E6%B1%82%E6%98%AF%E5%90%A6%E5%85%B3%E9%97%AD%E7%99%BD%E6%9D%A1(apply.close))
+
 其他：
 - [常见问题](https://github.com/xinyongfei/sdk-document/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - 首付游标识应用规范[（点击下载）](https://github.com/xinyongfei/sdk-document/blob/master/%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%94%E7%94%A8%E5%B5%8C%E5%85%A5%E9%A6%96%E4%BB%98%E6%B8%B8%E6%A0%87%E8%AF%86%E4%BD%BF%E7%94%A8%E8%A7%84%E8%8C%83.zip)
