@@ -37,7 +37,7 @@ loan_user|主贷款人|String|是|主贷款人，有可能与出行人相同，�
 ip|用户ip|String|必填|客户端IP|'127.0.0.1'
 flight_space_level|舱位等级|String|选填|舱位等级|A>B>C>D>E ，共5个等级
 tickets_source|出票方|String|选填|出票方|‘**航空公司’
-
+apply_id|商户的user_id|string|选题|商户的user_id|1231
 ### 响应参数说明
 
 参数|参数名称|类型|描述|范例 
