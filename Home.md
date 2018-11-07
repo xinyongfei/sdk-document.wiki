@@ -36,6 +36,7 @@
 - [账单和订单查询(user.bills)](https://github.com/xinyongfei/sdk-document/wiki/%E8%B4%A6%E5%8D%95%E5%92%8C%E8%AE%A2%E5%8D%95%E6%9F%A5%E8%AF%A2(user.bills))
 - [退款状态查询接口（trade.refund.status）](https://github.com/xinyongfei/sdk-document/wiki/%E9%80%80%E6%AC%BE%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3%EF%BC%88trade.refund.status%EF%BC%89)
 - [订单费率查询接口（trade.rate）](https://github.com/xinyongfei/sdk-document/wiki/%E8%AE%A2%E5%8D%95%E9%87%91%E9%A2%9D%E6%9F%A5%E5%88%86%E6%9C%9F(trade.rate))
+- [用户额度状态查询(user.apply.search)](https://github.com/xinyongfei/sdk-document/wiki/%E7%94%A8%E6%88%B7%E9%A2%9D%E5%BA%A6%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)
 
 其他：
 - [常见问题](https://github.com/xinyongfei/sdk-document/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
@@ -55,7 +56,7 @@
 - [交易取消接口(trade.cancel)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E5%8F%96%E6%B6%88%E6%8E%A5%E5%8F%A3(trade.cancel))
 - [交易对账单下载地址查询(trade.statement.downloadurl.query)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E5%AF%B9%E8%B4%A6%E5%8D%95%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80%E6%9F%A5%E8%AF%A2(trade.statement.downloadurl.query))
 - [异步通知(after_pay_notify)](https://github.com/xinyongfei/sdk-document/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
-- [用户额度状态查询(user.apply.search)](https://github.com/xinyongfei/sdk-document/wiki/%E7%94%A8%E6%88%B7%E9%A2%9D%E5%BA%A6%E7%8A%B6%E6%80%81%E6%9F%A5%E8%AF%A2)
+
 - [常见问题](https://github.com/xinyongfei/sdk-document/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - [快速接入指南](https://github.com/xinyongfei/sdk-document/wiki/%E5%BF%AB%E9%80%9F%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
 
