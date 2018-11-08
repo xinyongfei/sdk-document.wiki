@@ -16,7 +16,7 @@ trade_number|首付游订单号|String|是|用户在商家的订单侧重旅游�
 discount_id|优惠券ID|Int|否|创单后，返回的可用券列表。|256 依赖于rest.create总coupon.items
 discount_type|折扣类型|String|否|折扣类型|依赖于选中券的discount_type字段，如：order
 periods|分期数|Int|是|用户下单所选分期数|1、3、6、12
-ip|用户ip|String|必填|客户端IP|'127.0.0.1'
+ip|用户ip|String|否|客户端IP|'127.0.0.1'
 
 ### 响应参数说明
 
