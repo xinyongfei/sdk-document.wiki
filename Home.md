@@ -22,7 +22,6 @@
 - [额度查询接口(credit.query)](https://github.com/xinyongfei/sdk-document/wiki/%E9%A2%9D%E5%BA%A6%E7%94%B3%E8%AF%B7%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
 
 首付游新增API接口：
-- [额度申请API(credit.apply)](https://github.com/xinyongfei/sdk-document/wiki/%E9%A2%9D%E5%BA%A6%E7%94%B3%E8%AF%B7API%E6%8E%A5%E5%8F%A3(credit.apply2))
 - [交易创单API(rest.create)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E5%88%9B%E5%8D%95API(rest.create))
 - [交易收款API(rest.payment)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E6%94%B6%E5%8D%95API(rest.payment))
 - [绑卡操作API(rest.bind-card)](https://github.com/xinyongfei/sdk-document/wiki/%E7%BB%91%E5%8D%A1API(rest.bind.card))
