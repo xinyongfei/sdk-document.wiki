@@ -21,3 +21,45 @@ mobile|用户手机号|String|否|用户手机号|13811119999
 code|返回码| int |判断是否成功码|10000 
 message|返回内容| String |如果code != 10000 那么这里写出失败的原因|退款金额不正确
 result | 返回的分期内容| array ||
+
+
+- 返回示例
+
+``` 
+{
+    "periodsFeeInfos": [
+        {
+            "periods": 3, //期数
+            "each_period_fee": 0.009, //每期费率
+            "max_fund_request": 1200000, //最大请款金额（分）
+            "each_period_fee_discount": 1, //费率折扣率
+            "each_period_fee_amt": 20, //每期服务费
+            "each_period_capital": 100.34 //每期本金
+        },
+        {
+            "periods": 6,
+            "each_period_fee": 0.008,
+            "max_fund_request": 2400000, // 最大可分期金额
+            "each_period_fee_discount": 1,
+            "each_period_fee_amt": 20, //每期服务费
+            "each_period_capital": 100.34 //每期本金
+        },
+        {
+            "periods": 12,
+            "each_period_fee": 0,
+            "max_fund_request": 2400000, // 最大可分期金额
+            "each_period_fee_discount": 0,
+            "each_period_fee_amt": 20, //每期服务费
+            "each_period_capital": 100.34 //每期本金
+        },
+        {
+            "periods": 1,
+            "each_period_fee": 0,
+            "max_fund_request": 0,  // 最大可分期金额
+            "each_period_fee_discount": 1,  
+            "each_period_fee_amt": 20, //每期服务费
+            "each_period_capital": 100.34 //每期本金
+        }
+    ]
+}
+``` 
