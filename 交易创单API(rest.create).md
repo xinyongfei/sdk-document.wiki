@@ -40,6 +40,7 @@ tickets_source|出票方|String|选填|出票方|‘**航空公司’
 apply_id|商户的user_id|string|选题|商户的user_id|1231
 flight_space|舱位|String|选填|如为机票，则为机票的出行人舱位。如为附加升舱服务，则为用户原来的舱位，和升舱后的新舱位|A舱
 product_source|产品办理渠道|String|选填|产品办理渠道|柜台/app/电话客服等
+contact|联系人|String|是|联系人，有可能与出行人相同，也有可能不同。|{"name":"刘少帅","name_spelling":"liushaoshuai","id_card_number":"610481199207013453","mobile":"18629488128","email":"lesvere@live.com"}
 ### 响应参数说明
 
 参数|参数名称|类型|描述|范例 
