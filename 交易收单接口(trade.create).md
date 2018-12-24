@@ -91,7 +91,9 @@ email|邮箱|String|否|出行人邮箱地址|zhouxiaofa@qq.com
 　　　　　　"mobile":"136xxxx4541",
 　　　　　　"email":"yywangyi@gmail.com"
 　　　　}
-　　]
+　　]，
+   “loan_user”:{"name":"王小二",
+　　　　　　"id_card_number":"330281xxxxxxxx1756","mobile":"136xxxx4541",}
 }
 ```
 
