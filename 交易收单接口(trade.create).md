@@ -39,7 +39,7 @@ notify_url|通知地址|String|是|异步通知地址|https://xxx.com/after-pay-
 apply_id|额度申请id|String|否|额度申请id号|1010110
 apply_notify_url|额度开通通知地址|String|否|异步通知地址|https://xxx.com/after-apply-notify
 tourists|出行人列表(只传大人信息)|Array <Tourist>|是|出行人列表，根据出行人数填写，Tourist定义详见下方。|出行人列表，根据出行人数填写，Tourist定义详见下方。
-loan_user|融资人|String|否|当出行人和融资人为一人时候，loan_user和tourists中的信息一致。(目前阶段，仅川航需要。)|{"name":"刘少帅", "mobile": "610481199207013xxx", "id_card_number": "610481199207013xxx"}
+loan_user|融资人|String|否|当出行人和融资人为一人时候，loan_user和tourists中的信息一致。|{"name":"刘少帅", "mobile": "610481199207013xxx", "id_card_number": "610481199207013xxx"}
 
 备注：
 * 请求参数务必要真实，必须和商户处的订单信息一致
