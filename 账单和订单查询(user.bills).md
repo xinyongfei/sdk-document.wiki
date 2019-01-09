@@ -34,3 +34,4 @@ billsList|账单| array | 当前订单下的所有账单，数组 | []
 []should_pay_amount | 应该还款 | string | | 18 （分）
 []pay_status | 还款状态 | string | paid 已还 unpaid 未还 |
 []show_days | 应还天数 | string | 距离还款的天数 |
+[]days_overdue | 逾期天数 | string | 已过还款日期的天数 |
