@@ -4,6 +4,7 @@
 method: /score/apply-line
 商户请求首付游取消订单
 
+### http请求方式
 type: Get
 
 ###请求参数说明
@@ -14,6 +15,7 @@ type: Get
 | phoneNumber | 用户真实手机号 | String | 是 | 手机号来接受验证码 | 18900009999
 
 ###请求参数示例
+
 https://m.xinyongfei.cn/score/apply-line?userName=张**&idCardNumber=320000190001010911&phoneNumber=18900009999
 
 
