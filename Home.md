@@ -20,7 +20,7 @@
 - [异步通知(after_pay_notify)](https://github.com/xinyongfei/sdk-document/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
 - [额度申请接口(credit.apply)](https://github.com/xinyongfei/sdk-document/wiki/%E9%A2%9D%E5%BA%A6%E7%94%B3%E8%AF%B7%E6%8E%A5%E5%8F%A3)
 - [额度查询接口(credit.query)](https://github.com/xinyongfei/sdk-document/wiki/%E9%A2%9D%E5%BA%A6%E7%94%B3%E8%AF%B7%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
-- [开飞行飞接口(score-apply-line)](https://github.com/xinyongfei/sdk-document/wiki/%E9%A3%9E%E8%A1%8C%E4%BF%A1%E7%94%A8%E9%A3%9E%E6%8E%A5%E5%8F%A3(score-apply-line))  
+- [开飞行分接口(score-apply-line)](https://github.com/xinyongfei/sdk-document/wiki/%E9%A3%9E%E8%A1%8C%E4%BF%A1%E7%94%A8%E9%A3%9E%E6%8E%A5%E5%8F%A3(score-apply-line))  
 
 首付游新增API接口：
 - [交易创单API(rest.create)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E5%88%9B%E5%8D%95API(rest.create))
