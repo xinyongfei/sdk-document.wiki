@@ -21,12 +21,20 @@ mobile|用户手机号|String|否|用户手机号|13811119999
 code|返回码| int |判断是否成功码|10000 
 message|返回内容| String |如果code != 10000 那么这里写出失败的原因|退款金额不正确
 result | 返回的分期内容| array ||
+psnTotal | 该用户总共额度 | string |  600000 该用户总共额度
+psnAvailableAmt | 该用户总共可用额度 | string |  600000 （本额度需要根据用户选择的期数变化）
+checkUserCouponType | 可用优惠券类型 | string |  'none 无优惠券，order:立减；fee:免息；price:折扣
+userCoupon | 用户可用优惠券列表 | array || 
 
 
 - 返回示例
 
 ``` 
 {
+    "psnTotal": 600000,  // 该用户总共额度
+    "psnAvailableAmt": 600000,  // 该用户总共可用额度 （本额度需要根据用户选择的期数变化）
+    "checkUserCouponType": 'none', // 无优惠券，order:立减；fee:免息；price:折扣
+    "userCoupon":"", // 用户可用优惠券列表
     "periodsFeeInfos": [
         {
             "periods": 3, //期数
@@ -35,6 +43,9 @@ result | 返回的分期内容| array ||
             "each_period_fee_discount": 1, //费率折扣率
             "each_period_fee_amt": 20, //每期服务费
             "each_period_capital": 100.34 //每期本金
+            "discount_id": 1362910,  // 本期可用优惠券
+	    "discount_type": "order",  // 本期可用优惠券类型
+	    "discount_amount": 3000   // 本期可用优惠券金额
         },
         {
             "periods": 6,
@@ -43,6 +54,9 @@ result | 返回的分期内容| array ||
             "each_period_fee_discount": 1,
             "each_period_fee_amt": 20, //每期服务费
             "each_period_capital": 100.34 //每期本金
+             "discount_id": 1362910,  // 本期可用优惠券
+	    "discount_type": "order",  // 本期可用优惠券类型
+	    "discount_amount": 3000   // 本期可用优惠券金额
         },
         {
             "periods": 12,
@@ -51,6 +65,9 @@ result | 返回的分期内容| array ||
             "each_period_fee_discount": 0,
             "each_period_fee_amt": 20, //每期服务费
             "each_period_capital": 100.34 //每期本金
+            "discount_id": 1362910,  // 本期可用优惠券
+	    "discount_type": "order",  // 本期可用优惠券类型
+	    "discount_amount": 3000   // 本期可用优惠券金额
         },
         {
             "periods": 1,
@@ -59,6 +76,9 @@ result | 返回的分期内容| array ||
             "each_period_fee_discount": 1,  
             "each_period_fee_amt": 20, //每期服务费
             "each_period_capital": 100.34 //每期本金
+             "discount_id": 1362910,  // 本期可用优惠券
+	    "discount_type": "order",  // 本期可用优惠券类型
+	    "discount_amount": 3000   // 本期可用优惠券金额
         }
     ]
 }
