@@ -46,7 +46,7 @@ userCoupon | 用户可用优惠券列表 | array ||
             "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000,   // 本期可用优惠券金额
-            "psnAvailableAmtNow": 3000   // 本期需要使用额度3000
+            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
             "discount_memo": [] // 本次可用的优惠券的说明
         },
         {
@@ -59,7 +59,7 @@ userCoupon | 用户可用优惠券列表 | array ||
              "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000   // 本期可用优惠券金额
-             "psnAvailableAmtNow": 3000   // 本期需要使用额度3000
+            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
             "discount_memo": [] // 本次可用的优惠券的说明
         },
         {
@@ -72,7 +72,7 @@ userCoupon | 用户可用优惠券列表 | array ||
             "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000   // 本期可用优惠券金额
-             "psnAvailableAmtNow": 3000   // 本期需要使用额度3000
+            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
             "discount_memo": [] // 本次可用的优惠券的说明
         },
         {
@@ -85,7 +85,7 @@ userCoupon | 用户可用优惠券列表 | array ||
              "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000   // 本期可用优惠券金额
-             "psnAvailableAmtNow": 3000   // 本期需要使用额度3000
+            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
             "discount_memo": [] // 本次可用的优惠券的说明
         }
     ]
