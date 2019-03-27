@@ -20,11 +20,11 @@ mobile|用户手机号|String|否|用户手机号|13811119999
 ---|:--:|:--:|:--:|---:
 code|返回码| int |判断是否成功码|10000 
 message|返回内容| String |如果code != 10000 那么这里写出失败的原因|退款金额不正确
-result | 返回的分期内容| array ||
 []data
 -- psnTotal | 该用户总共额度 | string |  600000 该用户总共额度
 -- checkUserCouponType | 可用优惠券类型 | string |  'none 无优惠券，order:立减；fee:免息；price:折扣
-[] periodsFeeInfos | 优惠券可分期 | array | 分期的详细信息
+[]result | 返回的分期内容| array ||
+
 
 
 - 返回示例
@@ -32,11 +32,12 @@ result | 返回的分期内容| array ||
 ``` 
 "code":"",
 "message":"",
-"result": {
-    “data”: {
+“data”: {
        "psnTotal": 600000,  // 该用户总共额度
        "checkUserCouponType": 'none', // 无优惠券，order:立减；fee:免息；price:折扣
     },
+"result": {
+    
     "periodsFeeInfos": [
         {
             "periods": 3, //期数
@@ -48,7 +49,8 @@ result | 返回的分期内容| array ||
             "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000,   // 本期可用优惠券金额
-            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
+            "psnAvailableAmtNow": 3000   // 使用优惠券后的所需用的总额度
+            “psnAvailableAmtPreTotal” :3100 // 不实用优惠券的所需用的总额度
             "discount_memo": [] // 本次可用的优惠券的说明
         },
         {
@@ -61,7 +63,8 @@ result | 返回的分期内容| array ||
              "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000   // 本期可用优惠券金额
-            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
+            "psnAvailableAmtNow": 3000   // 使用优惠券后的所需用的总额度
+            “psnAvailableAmtPreTotal” :3100 // 不实用优惠券的所需用的总额度
             "discount_memo": [] // 本次可用的优惠券的说明
         },
         {
@@ -74,7 +77,8 @@ result | 返回的分期内容| array ||
             "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000   // 本期可用优惠券金额
-            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
+            "psnAvailableAmtNow": 3000   // 使用优惠券后的所需用的总额度
+            “psnAvailableAmtPreTotal” :3100 // 不实用优惠券的所需用的总额度
             "discount_memo": [] // 本次可用的优惠券的说明
         },
         {
@@ -87,7 +91,8 @@ result | 返回的分期内容| array ||
              "discount_id": 1362910,  // 本期可用优惠券
 	    "discount_type": "order",  // 本期可用优惠券类型
 	    "discount_amount": 3000   // 本期可用优惠券金额
-            "psnAvailableAmtNow": 3000   // 本期需要使用额度后剩余的额度
+            "psnAvailableAmtNow": 3000   // 使用优惠券后的所需用的总额度
+            “psnAvailableAmtPreTotal” :3100 // 不实用优惠券的所需用的总额度
             "discount_memo": [] // 本次可用的优惠券的说明
         }
     ]
