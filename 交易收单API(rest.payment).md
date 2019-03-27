@@ -30,6 +30,7 @@ merchant_order_id|商户订单id|String|商户订单号
 order_number|订单号|String|交易成功订单号
 total_fee|总服务费|String|订单总服务费
 discount_amount|订单优惠金额|String|订单各种优惠券、活动之后所减金额
+discount_name|订单优惠券名称|String|默认为空
 
 ### 响应参数示例
 ```json
