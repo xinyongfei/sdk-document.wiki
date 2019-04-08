@@ -58,6 +58,7 @@
 - [交易取消接口(trade.cancel)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E5%8F%96%E6%B6%88%E6%8E%A5%E5%8F%A3(trade.cancel))
 - [交易对账单下载地址查询(trade.statement.downloadurl.query)](https://github.com/xinyongfei/sdk-document/wiki/%E4%BA%A4%E6%98%93%E5%AF%B9%E8%B4%A6%E5%8D%95%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80%E6%9F%A5%E8%AF%A2(trade.statement.downloadurl.query))
 - [异步通知(after_pay_notify)](https://github.com/xinyongfei/sdk-document/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
+- [京东关联通知接口](https://github.com/xinyongfei/sdk-document/wiki/Jd-%E5%85%B3%E8%81%94%E9%80%9A%E7%9F%A53%E4%B8%AA%E6%8E%A5%E5%8F%A3)
 
 - [常见问题](https://github.com/xinyongfei/sdk-document/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 - [快速接入指南](https://github.com/xinyongfei/sdk-document/wiki/%E5%BF%AB%E9%80%9F%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
