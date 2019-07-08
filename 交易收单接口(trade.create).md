@@ -36,6 +36,7 @@ source_type|订单来源类型|String|是|订单来源类型：ios, android, pc,
 extra_param|额外参数|String|否|若使用该字段，则用户传非空值，收单接口原样返回|android
 return_url|回调地址|String|是|页面回调地址|https://xxx.com/return
 notify_url|通知地址|String|是|异步通知地址|https://xxx.com/after-pay-notify
+payment_url|失败地址|String|是|失败地址|xxx
 apply_id|额度申请id|String|否|额度申请id号|1010110
 apply_notify_url|额度开通通知地址|String|否|异步通知地址|https://xxx.com/after-apply-notify
 tourists|出行人列表(只传大人信息)|Array <Tourist>|是|出行人列表，根据出行人数填写，Tourist定义详见下方。|出行人列表，根据出行人数填写，Tourist定义详见下方。
